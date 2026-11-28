@@ -546,167 +546,6 @@
             max-width: 90%;
         }
 
-        /* Black Friday sale slide */
-        .bf-slide {
-            background:
-                radial-gradient(circle at 50% -10%, rgba(56, 132, 224, 0.18) 0%, rgba(56, 132, 224, 0) 55%),
-                linear-gradient(160deg, #141416 0%, #0c0c0e 60%, #08080a 100%);
-            color: #f4f0e6;
-        }
-
-        .bf-wrap {
-            width: min(94vw, 1560px);
-            display: flex;
-            flex-direction: column;
-            gap: min(1.5vh, 18px);
-        }
-
-        .bf-title {
-            font-size: min(12vw, 15.5vh);
-            font-weight: 900;
-            letter-spacing: -0.02em;
-            line-height: 0.86;
-            text-transform: uppercase;
-            color: #f7f3e8;
-            margin: 0;
-            text-align: center;
-        }
-
-        .bf-when {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: min(1.4vw, 18px);
-            font-size: min(1.9vw, 3vh);
-            font-weight: 800;
-            letter-spacing: 0.14em;
-            text-transform: uppercase;
-            color: #4aa3ff;
-        }
-
-        .bf-dash {
-            width: min(4vw, 60px);
-            height: 0.18em;
-            background: #4aa3ff;
-            flex: none;
-        }
-
-        .bf-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: min(1.3vw, 18px);
-        }
-
-        .bf-deal {
-            background: #1c1c1f;
-            border-radius: 10px;
-            padding: min(1.6vh, 22px) min(1.4vw, 24px);
-            text-align: left;
-        }
-
-        .bf-value {
-            font-size: min(4.6vw, 7.2vh);
-            text-transform: uppercase;
-            font-weight: 900;
-            letter-spacing: -0.02em;
-            line-height: 1;
-            color: #4aa3ff;
-            margin-bottom: 0.12em;
-        }
-
-        .bf-value.cream { color: #f7f3e8; }
-
-        .bf-label {
-            font-size: min(1.5vw, 2.3vh);
-            font-weight: 800;
-            letter-spacing: 0.06em;
-            text-transform: uppercase;
-            color: #f7f3e8;
-        }
-
-        .bf-sub {
-            font-size: min(1.15vw, 1.8vh);
-            font-weight: 600;
-            letter-spacing: 0.06em;
-            text-transform: uppercase;
-            color: #8b8b92;
-            margin-top: 0.35em;
-        }
-
-        .bf-deckbar {
-            background: #2f8ef7;
-            color: #0b0b0d;
-            border-radius: 10px;
-            padding: min(1.5vh, 20px) min(1.6vw, 28px);
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: min(2vw, 30px);
-        }
-
-        .bf-deckeyebrow {
-            font-size: min(0.95vw, 1.5vh);
-            font-weight: 800;
-            letter-spacing: 0.16em;
-            text-transform: uppercase;
-            margin-bottom: 0.3em;
-        }
-
-        .bf-deckline {
-            font-size: min(2.1vw, 3.2vh);
-            font-weight: 900;
-            text-transform: uppercase;
-            letter-spacing: 0.01em;
-            line-height: 1.05;
-        }
-
-        .bf-free {
-            font-size: min(5.4vw, 8.2vh);
-            font-weight: 900;
-            line-height: 0.85;
-            letter-spacing: -0.03em;
-            text-transform: uppercase;
-            flex: none;
-        }
-
-        .bf-stock {
-            border: 2px solid #3a3a3e;
-            border-radius: 10px;
-            padding: min(1.3vh, 18px) min(1.4vw, 24px);
-            display: flex;
-            align-items: center;
-            gap: min(1.6vw, 24px);
-        }
-
-        .bf-stocklabel {
-            font-size: min(1.55vw, 2.4vh);
-            font-weight: 900;
-            letter-spacing: 0.06em;
-            text-transform: uppercase;
-            color: #4aa3ff;
-            white-space: nowrap;
-            padding-right: min(1.6vw, 24px);
-            border-right: 2px solid #3a3a3e;
-        }
-
-        .bf-stockitems {
-            font-size: min(1.3vw, 2vh);
-            font-weight: 600;
-            letter-spacing: 0.07em;
-            text-transform: uppercase;
-            line-height: 1.45;
-            color: #f7f3e8;
-        }
-
-        .bf-foot {
-            display: flex;
-            justify-content: space-between;
-            font-size: min(1.05vw, 1.7vh);
-            font-weight: 700;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-            color: #7e7e86;
-        }
 
         /* Marvel Super Heroes draft slide */
         .marvel-slide {
@@ -887,111 +726,6 @@
                 linear-gradient(150deg, #2a1024 0%, #150a16 55%, #0a0509 100%);
         }
 
-        /* Thanksgiving greeting slide */
-        .thanks-slide {
-            background:
-                radial-gradient(circle at 18% 18%, rgba(216, 138, 48, 0.22) 0%, rgba(216, 138, 48, 0) 42%),
-                radial-gradient(circle at 84% 80%, rgba(158, 58, 30, 0.30) 0%, rgba(158, 58, 30, 0) 48%),
-                linear-gradient(155deg, #2b1608 0%, #170b05 55%, #0b0503 100%);
-            color: #f7edd8;
-        }
-
-        .thanks-slide::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background-image: radial-gradient(rgba(255, 219, 158, 0.55) 1px, transparent 1.6px);
-            background-size: 210px 210px;
-            opacity: 0.10;
-            z-index: 1;
-        }
-
-        .thanks-content {
-            position: relative;
-            z-index: 2;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            max-width: 1150px;
-        }
-
-        .thanks-badge {
-            font-size: 0.72rem;
-            font-weight: 800;
-            text-transform: uppercase;
-            letter-spacing: 3px;
-            color: #e8b866;
-            border: 1px solid rgba(232, 184, 102, 0.45);
-            border-radius: 30px;
-            padding: 5px 16px;
-            margin-bottom: 16px;
-        }
-
-        .thanks-title {
-            font-size: min(6.4vw, 10.2vh);
-            font-weight: 900;
-            line-height: 1.02;
-            letter-spacing: 1px;
-            color: #fbefd9;
-            margin: 0 0 14px;
-            text-shadow: 0 6px 30px rgba(0, 0, 0, 0.55);
-        }
-
-        .thanks-sub {
-            font-size: min(1.5vw, 2.3vh);
-            font-weight: 600;
-            letter-spacing: 0.04em;
-            color: rgba(247, 237, 216, 0.75);
-            margin-bottom: min(2.6vh, 26px);
-        }
-
-        .thanks-rule {
-            width: min(12vw, 180px);
-            height: 3px;
-            border-radius: 2px;
-            background: linear-gradient(90deg, rgba(232,184,102,0) 0%, #e8b866 50%, rgba(232,184,102,0) 100%);
-            margin-bottom: min(2.4vh, 24px);
-        }
-
-        .thanks-rows {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: min(1.4vw, 18px);
-        }
-
-        .thanks-chip {
-            border: 1px solid rgba(232, 184, 102, 0.35);
-            background: rgba(255, 255, 255, 0.04);
-            border-radius: 12px;
-            padding: min(1.6vh, 18px) min(1.6vw, 26px);
-            text-align: left;
-        }
-
-        .thanks-chip .t-day {
-            font-size: min(0.85vw, 1.35vh);
-            font-weight: 800;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-            color: #e8b866;
-            margin-bottom: 0.35em;
-        }
-
-        .thanks-chip .t-main {
-            font-size: min(1.55vw, 2.4vh);
-            font-weight: 800;
-            color: #fbefd9;
-            line-height: 1.2;
-        }
-
-        .thanks-note {
-            margin-top: min(2.4vh, 24px);
-            font-size: min(1.05vw, 1.7vh);
-            letter-spacing: 0.2em;
-            text-transform: uppercase;
-            color: rgba(247, 237, 216, 0.5);
-        }
 
         /* Left-aligned promo variant: key art / logo lockup sits on the right */
         .promo-slide.promo-left {
@@ -1099,12 +833,8 @@
             </svg>
             <div class="holiday-badge">Holiday Hours</div>
             <h1 class="holiday-title">Holiday Hours</h1>
-            <div class="holiday-subtitle">Zamliy TCG &middot; November &amp; December</div>
+            <div class="holiday-subtitle">Zamliy TCG &middot; December &amp; January</div>
             <ul class="holiday-list">
-                <li>
-                    <span class="h-date">Thu, Nov 26</span>
-                    <span class="h-note">Thanksgiving &middot; Closed</span>
-                </li>
                 <li>
                     <span class="h-date">Thu &amp; Fri, Dec 24&ndash;25</span>
                     <span class="h-note">Christmas &middot; Closed</span>
@@ -1122,68 +852,7 @@
         </div>
     </div>
 
-    <!-- Slide 3: Happy Thanksgiving -->
-    <div class="slide thanks-slide">
-        <div class="thanks-content">
-            <div class="thanks-badge">Zamliy TCG &middot; Round Lake, IL</div>
-            <h1 class="thanks-title">Happy Thanksgiving</h1>
-            <div class="thanks-sub">Thank you for being part of our community</div>
-            <div class="thanks-rule"></div>
-            <div class="thanks-rows">
-                <div class="thanks-chip">
-                    <div class="t-day">Thursday, Nov 26</div>
-                    <div class="t-main">Closed for the holiday</div>
-                </div>
-                <div class="thanks-chip">
-                    <div class="t-day">Friday, Nov 27</div>
-                    <div class="t-main">Back at 10 AM for Black Friday</div>
-                </div>
-            </div>
-            <div class="thanks-note">See you Friday</div>
-        </div>
-    </div>
-
-    <!-- Slide 4: Black Friday Sale (Nov 27) -->
-    <div class="slide bf-slide">
-        <div class="bf-wrap">
-            <h1 class="bf-title">Black Friday</h1>
-            <div class="bf-when"><span class="bf-dash"></span>Friday, November 27 &middot; Doors open 10 AM</div>
-            <div class="bf-grid">
-                <div class="bf-deal">
-                    <div class="bf-value">15% Off</div>
-                    <div class="bf-label">All Warhammer Products</div>
-                </div>
-                <div class="bf-deal">
-                    <div class="bf-value">15% Off</div>
-                    <div class="bf-label">All Supplies</div>
-                </div>
-                <div class="bf-deal">
-                    <div class="bf-value cream">$119.99</div>
-                    <div class="bf-label">Lorcana &amp; Riftbound</div>
-                    <div class="bf-sub">Booster Boxes &middot; Each</div>
-                </div>
-                <div class="bf-deal">
-                    <div class="bf-value cream">$6.99</div>
-                    <div class="bf-label">Lord of the Rings</div>
-                    <div class="bf-sub">Booster Packs &middot; Limit 6</div>
-                </div>
-            </div>
-            <div class="bf-deckbar">
-                <div class="bf-decktext">
-                    <div class="bf-deckeyebrow">Commander Deck Deal</div>
-                    <div class="bf-deckline">Buy a Commander Deck, Get Dragon Shield Sleeves</div>
-                </div>
-                <div class="bf-free">Free</div>
-            </div>
-            <div class="bf-stock">
-                <div class="bf-stocklabel">Back in stock</div>
-                <div class="bf-stockitems">Reality Fracture Collector Boosters<br>Select Pok&eacute;mon Product</div>
-            </div>
-            <div class="bf-foot"><span>zamliytcg.com</span><span>While supplies last</span></div>
-        </div>
-    </div>
-
-    <!-- Slide 5: Weekly Events (repeat) -->
+    <!-- Slide 3: Weekly Events (repeat) -->
     <div class="slide">
         <h1>Weekly Event Schedule</h1>
         <ul class="event-list">
@@ -1222,7 +891,7 @@
         </div>
     </div>
 
-    <!-- Slide 6: Marvel Super Heroes Draft Night (Nov 28) -->
+    <!-- Slide 4: Marvel Super Heroes Draft Night (Nov 28) -->
     <div class="slide promo-slide marvel-slide">
         <div class="promo-content">
             <img src="logos/magic-logo.svg" alt="Magic: The Gathering" class="promo-game-logo">
@@ -1249,7 +918,7 @@
         </div>
     </div>
 
-    <!-- Slide 7: MTG Draft Night -->
+    <!-- Slide 5: MTG Draft Night -->
     <div class="slide promo-slide draft-slide">
         <div class="promo-content">
             <img src="logos/magic-logo.svg" alt="Magic: The Gathering" class="promo-game-logo">
