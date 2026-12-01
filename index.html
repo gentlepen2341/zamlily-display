@@ -304,6 +304,39 @@
             letter-spacing: 0.5px;
         }
 
+
+        /* Ranked ladder slides (Supabase-backed) */
+        .ranked-slide { justify-content: flex-start; padding: 74px 44px 24px; }
+        .rk-head { display: flex; align-items: center; justify-content: center; gap: 16px; width: 100%; }
+        .rk-logo { height: clamp(22px, 4.2vh, 52px); width: auto; }
+        .rk-title { font-size: clamp(1.2rem, 3.5vh, 2.8rem); font-weight: 900; color: #1d4ed8; letter-spacing: .5px; line-height: 1; }
+        .rk-title span { color: #1a1a1a; font-weight: 800; }
+        .rk-meta { width: 100%; text-align: center; font-size: clamp(.62rem, 1.25vh, 1.05rem); color: #555; margin-top: 4px; font-weight: 600; }
+        .rk-meta b { color: #1d4ed8; }
+        .rk-board { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 clamp(10px, 1.5vw, 36px); width: 100%; max-width: 1680px; margin-top: clamp(6px, 1.4vh, 18px); }
+        .rk-col { list-style: none; display: grid; gap: clamp(3px, .55vh, 10px); min-height: 0; }
+        .rk-row { display: grid; align-items: center; overflow: hidden;
+                  grid-template-columns: clamp(1.4rem, 2.6vh, 2.6rem) minmax(0, 1fr) auto clamp(2.4rem, 4.4vh, 4.2rem) clamp(2rem, 3.4vh, 3rem);
+                  gap: clamp(5px, .8vw, 18px);
+                  background: #fff; border: 1px solid #e5e9f0; border-left: 4px solid #94a3b8; border-radius: 0 8px 8px 0;
+                  padding: 0 clamp(8px, .8vw, 18px); box-shadow: 0 1px 3px rgba(0, 0, 0, .05); }
+        .rk-pos { font-weight: 900; color: #64748b; text-align: right; font-variant-numeric: tabular-nums; font-size: clamp(.72rem, 1.9vh, 1.4rem); }
+        .rk-name { font-weight: 700; color: #1a1a1a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: clamp(.72rem, 1.9vh, 1.4rem); }
+        .rk-tier { font-size: clamp(.5rem, 1.05vh, .8rem); font-weight: 800; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap;
+                   border: 1px solid #e6ebf2; background: #f7f9fc; border-radius: 999px; padding: .3em .8em; }
+        .rk-sp { font-weight: 800; color: #1a1a1a; text-align: right; font-variant-numeric: tabular-nums; font-size: clamp(.7rem, 1.75vh, 1.3rem); }
+        .rk-sp small { font-size: .58em; color: #94a3b8; font-weight: 700; margin-left: 1px; }
+        .rk-mv { font-size: clamp(.55rem, 1.15vh, .9rem); font-weight: 800; text-align: right; color: #94a3b8; }
+        .rk-mv.up { color: #16a34a; } .rk-mv.down { color: #dc2626; } .rk-mv.new { color: #0ea5e9; font-size: .72em; letter-spacing: .02em; }
+        .rk-row.p1 { border-left-color: #eab308; background: linear-gradient(90deg, #fffbeb, #fff 55%); }
+        .rk-row.p2 { border-left-color: #9ca3af; background: linear-gradient(90deg, #f8fafc, #fff 55%); }
+        .rk-row.p3 { border-left-color: #d97706; background: linear-gradient(90deg, #fff7ed, #fff 55%); }
+        .rk-row.empty { background: #f8fafc; border-left-style: dashed; border-left-color: #e2e8f0; box-shadow: none; }
+        .rk-row.empty .rk-name { color: #94a3b8; font-weight: 600; text-transform: uppercase; font-size: clamp(.5rem, 1.15vh, .8rem); letter-spacing: .08em; }
+        .rk-row.empty .rk-pos { color: #cbd5e1; }
+        .rk-foot { margin-top: clamp(4px, 1vh, 12px); font-size: clamp(.55rem, 1.15vh, .9rem); color: #64748b; font-weight: 600; text-align: center; }
+        .rk-foot b { color: #1d4ed8; }
+
         /* Progress bar */
         .progress-bar {
             position: fixed;
@@ -772,6 +805,10 @@
             .promo-game-logo { max-height: 68px; }
             .promo-cta { font-size: 1.15rem; }
         }
+
+        @media (max-height: 800px) {
+            .ranked-slide { padding: 56px 22px 14px; }
+        }
     </style>
 </head>
 <body>
@@ -939,6 +976,39 @@
         </div>
     </div>
 
+
+    <!-- Ranked ladder: One Piece -->
+    <div class="slide ranked-slide" data-game="onepiece">
+        <div class="rk-head">
+            <img class="rk-logo" src="logos/onepiece-tcg-logo.png" alt="One Piece">
+            <div class="rk-title">One Piece <span>Ranked</span></div>
+        </div>
+        <div class="rk-meta" data-meta>Loading the ladder…</div>
+        <div class="rk-board" data-board></div>
+        <div class="rk-foot">Top 16 on the ladder · <b> every round win earns bonus SP</b></div>
+    </div>
+
+    <!-- Ranked ladder: Riftbound -->
+    <div class="slide ranked-slide" data-game="riftbound">
+        <div class="rk-head">
+            <div class="rk-title">Riftbound <span>Ranked</span></div>
+        </div>
+        <div class="rk-meta" data-meta>Loading the ladder…</div>
+        <div class="rk-board" data-board></div>
+        <div class="rk-foot">Top 16 on the ladder · <b>every round win earns bonus SP</b></div>
+    </div>
+
+    <!-- Ranked ladder: Magic -->
+    <div class="slide ranked-slide" data-game="mtg">
+        <div class="rk-head">
+            <img class="rk-logo" src="logos/magic-logo.svg" alt="Magic: The Gathering">
+            <div class="rk-title">Magic <span>Ranked</span></div>
+        </div>
+        <div class="rk-meta" data-meta>Loading the ladder…</div>
+        <div class="rk-board" data-board></div>
+        <div class="rk-foot">Top 16 on the ladder · <b>every round win earns bonus SP</b></div>
+    </div>
+
     <div class="progress-bar" id="progress"></div>
     <div class="indicators" id="indicators"></div>
 
@@ -1009,5 +1079,132 @@
             }
         });
     </script>
+
+<script>
+    // Ranked ladder slides — live from Supabase (same data as the /ranked page on the shop Pi)
+    (function () {
+        const SB = 'https://zayzhfctzopbwcwvnrcd.supabase.co';
+        const KEY = 'sb_publishable_RLgLp_Bedzo3f4g9VCsmjA__Ub7FMJ_';
+        const TOP = 16;
+        const TIER_COLORS = {
+            Challenger: '#b45309', Grandmaster: '#dc2626', Master: '#7c3aed', Diamond: '#0284c7',
+            Emerald: '#059669', Platinum: '#0d9488', Gold: '#b45309', Silver: '#64748b',
+            Bronze: '#a16207', Iron: '#475569'
+        };
+
+        const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+        const tierLabel = r => !r.tier ? 'Unranked' : (r.division ? r.tier + ' ' + r.division : r.tier);
+
+        async function rest(path) {
+            const res = await fetch(SB + '/rest/v1' + path, {
+                cache: 'no-store',
+                headers: { apikey: KEY, Authorization: 'Bearer ' + KEY }
+            });
+            if (!res.ok) throw new Error(path + ' -> HTTP ' + res.status);
+            return res.json();
+        }
+
+        async function pickSeason(gameId) {
+            const seasons = await rest('/seasons?select=id,name,status,starts_on,planned_nights,slots,final_positions,created_at&game_id=eq.' + gameId + '&order=created_at.desc');
+            if (!seasons.length) return null;
+            const active = seasons.filter(s => s.status === 'active');
+            const pool = active.length ? active : [seasons[0]];
+            const boards = await Promise.all(pool.map(s => rest('/ladder?select=player_id,name,position,tier,division,lp,shields,prev_position&season_id=eq.' + s.id).catch(() => [])));
+            let best = null, bestScore = -1;
+            pool.forEach((s, i) => {
+                const placed = boards[i].filter(r => r.position).length;
+                const score = (s.status === 'active' ? 1000000 : 0) + placed * 10 + (Date.parse(s.created_at) || 0) / 1e13;
+                if (score > bestScore) { bestScore = score; best = { season: s, rows: boards[i] }; }
+            });
+            return best;
+        }
+
+        function applyFinal(rows, season) {
+            const order = season && season.final_positions;
+            if (!Array.isArray(order) || !order.length) return rows;
+            const byId = new Map(rows.map(r => [r.player_id, r]));
+            const top = order.map((id, i) => {
+                const r = byId.get(id);
+                if (!r) return null;
+                const slot = (season.slots || []).find(s => i + 1 >= s.from && i + 1 <= s.to);
+                return Object.assign({}, r, { position: i + 1, tier: slot ? slot.tier : r.tier, division: null });
+            }).filter(Boolean);
+            const rest = rows.filter(r => order.indexOf(r.player_id) === -1).map((r, i) => Object.assign({}, r, { position: order.length + i + 1 }));
+            return top.concat(rest);
+        }
+
+        function rowHtml(r) {
+            const color = TIER_COLORS[r.tier] || '#94a3b8';
+            let mv = '', mvCls = '';
+            if (r.prev_position && r.position) {
+                const d = r.prev_position - r.position;
+                if (d > 0) { mv = '▲' + d; mvCls = 'up'; }
+                else if (d < 0) { mv = '▼' + (-d); mvCls = 'down'; }
+                else { mv = '–'; }
+            } else if (r.position) { mv = 'NEW'; mvCls = 'new'; }
+            return '<li class="rk-row p' + r.position + '">'
+                + '<span class="rk-pos">' + r.position + '</span>'
+                + '<span class="rk-name">' + esc(r.name) + '</span>'
+                + '<span class="rk-tier" style="color:' + color + '">' + esc(tierLabel(r)) + '</span>'
+                + '<span class="rk-sp">' + Number(r.lp).toLocaleString() + '<small>SP</small></span>'
+                + '<span class="rk-mv ' + mvCls + '">' + mv + '</span>'
+                + '</li>';
+        }
+
+        function emptyHtml(from, to) {
+            const out = [];
+            for (let p = from; p <= to; p++) {
+                out.push('<li class="rk-row empty"><span class="rk-pos">' + p + '</span><span class="rk-name">Open spot</span><span></span><span></span><span></span></li>');
+            }
+            return out.join('');
+        }
+
+        async function renderSlide(el) {
+            const slug = el.getAttribute('data-game');
+            const meta = el.querySelector('[data-meta]');
+            const board = el.querySelector('[data-board]');
+            try {
+                const games = await rest('/games?select=id,slug,name&slug=eq.' + slug);
+                const game = games[0];
+                if (!game) { meta.textContent = 'Game not set up yet'; return; }
+                const picked = await pickSeason(game.id);
+                if (!picked) { meta.textContent = game.name + ' ranked opens with the first season'; return; }
+                const season = picked.season;
+                const nights = await rest('/nights?select=played_on,status&season_id=eq.' + season.id).catch(() => []);
+                const closed = nights.filter(n => n.status === 'closed').sort((a, b) => String(b.played_on).localeCompare(String(a.played_on)));
+                const rows = applyFinal(picked.rows, season).filter(r => r.position).sort((a, b) => a.position - b.position).slice(0, TOP);
+
+                if (!rows.length) {
+                    meta.textContent = season.name + ' · the ladder opens with the first ranked night';
+                    board.innerHTML = '';
+                    return;
+                }
+
+                const perCol = Math.ceil(TOP / 2);
+                const left = rows.slice(0, perCol);
+                const right = rows.slice(perCol);
+                const leftHtml = left.map(rowHtml).join('') + (left.length < perCol ? emptyHtml(left.length + 1, perCol) : '');
+                const rightHtml = right.map(rowHtml).join('') + (right.length < perCol ? emptyHtml(perCol + right.length + 1, TOP) : '');
+                board.innerHTML = '<ol class="rk-col" style="grid-template-rows:repeat(' + perCol + ',1fr)">' + leftHtml + '</ol>'
+                    + '<ol class="rk-col" style="grid-template-rows:repeat(' + perCol + ',1fr)">' + rightHtml + '</ol>';
+
+                const cutoff = rows.length >= TOP ? Number(rows[TOP - 1].lp).toLocaleString() : null;
+                meta.innerHTML = '<b>' + esc(season.name) + '</b>'
+                    + ' · Night ' + closed.length + ' of ' + (season.planned_nights || '?') +
+                    (cutoff ? ' · <b>#' + TOP + ' cutoff ' + cutoff + ' SP</b>' : ' · <b>' + (TOP - rows.length) + ' spots open</b>');
+            } catch (e) {
+                meta.textContent = 'Ladder unavailable right now';
+                console.warn('ranked slide failed', slug, e);
+            }
+        }
+
+        function renderAll() {
+            document.querySelectorAll('.ranked-slide').forEach(el => renderSlide(el));
+        }
+
+        renderAll();
+        setInterval(renderAll, 5 * 60 * 1000);
+    })();
+</script>
 </body>
 </html>
