@@ -737,6 +737,12 @@
             white-space: nowrap;
         }
 
+        /* Star Trek draft slide: key art carries its own Magic | Star Trek lockup top-left, so keep copy below it */
+        .promo-slide.promo-left.promo-lockup-top .promo-content {
+            max-width: 56%;
+            margin-top: 150px;
+        }
+
         @media (min-width: 1920px) {
             .promo-title { font-size: 2.6rem; }
             .promo-subtitle { font-size: 1.3rem; }
@@ -868,7 +874,7 @@
 
 
     <!-- Slide 4: Star Trek Draft Night (Dec 19) -->
-    <div class="slide promo-slide promo-left" style="background-image: url('images/marketing/mtg-star-trek-keyart.jpg');">
+    <div class="slide promo-slide promo-left promo-lockup-top" style="background-image: url('images/marketing/mtg-star-trek-keyart.jpg');">
         <div class="promo-content">
             <div class="promo-badge">Draft Night &middot; This Saturday</div>
             <h1 class="promo-title">Star Trek</h1>
