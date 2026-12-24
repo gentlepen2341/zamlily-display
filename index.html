@@ -737,10 +737,28 @@
             white-space: nowrap;
         }
 
-        /* Star Trek draft slide: key art carries its own Magic | Star Trek lockup top-left, so keep copy below it */
-        .promo-slide.promo-left.promo-lockup-top .promo-content {
-            max-width: 56%;
-            margin-top: 80px;
+        /* Chaos draft slide: the three sets in the mix */
+        .chaos-sets {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px 12px;
+            margin: 4px 0 14px;
+        }
+
+        .chaos-sets span {
+            padding: 6px 16px;
+            border: 1px solid rgba(226, 105, 60, 0.55);
+            border-radius: 999px;
+            background: rgba(226, 105, 60, 0.12);
+            color: #f4efe4;
+            font-size: 0.95rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        @media (min-width: 1920px) {
+            .chaos-sets span { font-size: 1.25rem; padding: 8px 22px; }
         }
 
         @media (min-width: 1920px) {
@@ -873,16 +891,22 @@
     </div>
 
 
-    <!-- Slide 4: Star Trek Draft Night (Dec 19) -->
-    <div class="slide promo-slide promo-left promo-lockup-top" style="background-image: url('images/marketing/mtg-star-trek-keyart.jpg');">
+    <!-- Slide 4: Chaos Draft Night (Dec 26) -->
+    <div class="slide promo-slide draft-slide">
         <div class="promo-content">
+            <img src="logos/magic-logo.svg" alt="Magic: The Gathering" class="promo-game-logo">
             <div class="promo-badge">Draft Night &middot; This Saturday</div>
-            <h1 class="promo-title">Star Trek</h1>
+            <h1 class="promo-title">Chaos Draft</h1>
             <div class="promo-subtitle">Magic: The Gathering &middot; Booster Draft</div>
+            <div class="chaos-sets">
+                <span>Marvel Super Heroes</span>
+                <span>Teenage Mutant Ninja Turtles</span>
+                <span>Foundations</span>
+            </div>
             <div class="promo-dates">
                 <div class="promo-date-card">
                     <div class="day">Saturday</div>
-                    <div class="date">December 19</div>
+                    <div class="date">December 26</div>
                     <div class="time">6:30 PM</div>
                 </div>
                 <div class="promo-date-card">
