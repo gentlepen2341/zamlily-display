@@ -737,28 +737,64 @@
             white-space: nowrap;
         }
 
-        /* Chaos draft slide: the three sets in the mix */
-        .chaos-sets {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 10px 12px;
-            margin: 4px 0 14px;
+        /* Holiday slide: two emphasized rows (early close / late open) */
+        .holiday-list li.h-key {
+            padding: 20px 8px;
+            align-items: center;
         }
 
-        .chaos-sets span {
-            padding: 6px 16px;
-            border: 1px solid rgba(226, 105, 60, 0.55);
-            border-radius: 999px;
-            background: rgba(226, 105, 60, 0.12);
-            color: #f4efe4;
-            font-size: 0.95rem;
+        .holiday-list li.h-key .h-date {
+            font-size: 2rem;
+            display: flex;
+            flex-direction: column;
+            text-align: left;
+        }
+
+        .holiday-list li.h-key .h-date small {
+            font-size: 0.8rem;
             font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: rgba(244, 239, 228, 0.55);
+            margin-top: 2px;
+        }
+
+        .holiday-list li.h-key .h-note {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+        }
+
+        .holiday-list li.h-key .h-note em {
+            font-style: normal;
+            font-size: 0.85rem;
+            font-weight: 800;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: #e8c98a;
+        }
+
+        .holiday-list li.h-key .h-note strong {
+            font-size: 2.3rem;
+            font-weight: 800;
+            color: #fff8e6;
             letter-spacing: 0.5px;
         }
 
         @media (min-width: 1920px) {
-            .chaos-sets span { font-size: 1.25rem; padding: 8px 22px; }
+            .holiday-list li.h-key { padding: 28px 10px; }
+            .holiday-list li.h-key .h-date { font-size: 2.6rem; }
+            .holiday-list li.h-key .h-date small { font-size: 1rem; }
+            .holiday-list li.h-key .h-note em { font-size: 1.05rem; }
+            .holiday-list li.h-key .h-note strong { font-size: 3.1rem; }
+        }
+
+        @media (max-height: 800px) {
+            .holiday-list li.h-key { padding: 12px 8px; }
+            .holiday-list li.h-key .h-date { font-size: 1.35rem; }
+            .holiday-list li.h-key .h-date small { font-size: 0.6rem; }
+            .holiday-list li.h-key .h-note em { font-size: 0.66rem; }
+            .holiday-list li.h-key .h-note strong { font-size: 1.6rem; }
         }
 
         @media (min-width: 1920px) {
@@ -843,28 +879,19 @@
                     <path d="M82 36l-9-2M82 36l-2 9M18 64l9 2M18 64l2-9"/>
                 </g>
             </svg>
-            <div class="holiday-badge">Holiday Hours</div>
+            <div class="holiday-badge">New Year&rsquo;s Hours</div>
             <h1 class="holiday-title">Holiday Hours</h1>
-            <div class="holiday-subtitle">Zamliy TCG &middot; December &amp; January</div>
+            <div class="holiday-subtitle">Zamliy TCG &middot; New Year&rsquo;s Weekend</div>
             <ul class="holiday-list">
-                <li>
-                    <span class="h-date">Thu, Dec 24</span>
-                    <span class="h-note">Christmas Eve &middot; Closed</span>
+                <li class="h-key">
+                    <span class="h-date">Thu, Dec 31<small>New Year&rsquo;s Eve</small></span>
+                    <span class="h-note"><em>Closing early</em><strong>Close at 5:00 PM</strong></span>
                 </li>
-                <li>
-                    <span class="h-date">Fri, Dec 25</span>
-                    <span class="h-note">Christmas Day &middot; Closed</span>
-                </li>
-                <li>
-                    <span class="h-date">Thu, Dec 31</span>
-                    <span class="h-note">New Year&rsquo;s Eve &middot; Close at 5:00 PM</span>
-                </li>
-                <li>
-                    <span class="h-date">Fri, Jan 1</span>
-                    <span class="h-note">New Year&rsquo;s Day &middot; Open at 2:00 PM</span>
+                <li class="h-key">
+                    <span class="h-date">Fri, Jan 1<small>New Year&rsquo;s Day</small></span>
+                    <span class="h-note"><em>Opening late</em><strong>Open at 2:00 PM</strong></span>
                 </li>
             </ul>
-            <div class="holiday-note">Per Tom&rsquo;s request, we are closed the 24th (Christmas Eve) and the 25th (Christmas Day)</div>
             <div class="holiday-note holiday-note-sub">Happy holidays from all of us at Zamliy TCG</div>
         </div>
     </div>
@@ -891,22 +918,17 @@
     </div>
 
 
-    <!-- Slide 4: Chaos Draft Night (Dec 26) -->
-    <div class="slide promo-slide draft-slide">
+    <!-- Slide 4: Reality Fracture Draft Night (Jan 2) -->
+    <div class="slide promo-slide promo-left" style="background-image: url('images/marketing/mtg-reality-fracture-keyart.jpg');">
         <div class="promo-content">
             <img src="logos/magic-logo.svg" alt="Magic: The Gathering" class="promo-game-logo">
             <div class="promo-badge">Draft Night &middot; This Saturday</div>
-            <h1 class="promo-title">Chaos Draft</h1>
+            <h1 class="promo-title">Reality Fracture</h1>
             <div class="promo-subtitle">Magic: The Gathering &middot; Booster Draft</div>
-            <div class="chaos-sets">
-                <span>Marvel Super Heroes</span>
-                <span>Teenage Mutant Ninja Turtles</span>
-                <span>Foundations</span>
-            </div>
             <div class="promo-dates">
                 <div class="promo-date-card">
                     <div class="day">Saturday</div>
-                    <div class="date">December 26</div>
+                    <div class="date">January 2</div>
                     <div class="time">6:30 PM</div>
                 </div>
                 <div class="promo-date-card">
