@@ -394,16 +394,6 @@
             .promo-date-card .time { font-size: 0.7rem; }
             .promo-cta { font-size: 0.75rem; padding: 6px 14px; }
             .promo-game-logo { max-height: 38px; margin-bottom: 8px; }
-            .holiday-flake { width: 26px; height: 26px; margin-bottom: 6px; }
-            .holiday-badge { font-size: 0.58rem; padding: 3px 12px; margin-bottom: 7px; }
-            .holiday-title { font-size: 1.45rem; letter-spacing: 3px; }
-            .holiday-subtitle { font-size: 0.62rem; margin-bottom: 10px; }
-            .holiday-list { margin-bottom: 8px; }
-            .holiday-list li { padding: 5px 2px; }
-            .h-date { font-size: 0.86rem; }
-            .h-note { font-size: 0.76rem; }
-            .holiday-note { font-size: 0.58rem; }
-            .holiday-note.holiday-note-sub { font-size: 0.5rem; }
         }
 
         /* Responsive for TV */
@@ -585,124 +575,6 @@
         }
 
 
-        /* Holiday hours slide (minimalist seasonal) */
-        .holiday-slide {
-            background:
-                radial-gradient(circle at 18% 16%, rgba(255, 210, 120, 0.10) 0%, rgba(255, 210, 120, 0) 34%),
-                radial-gradient(circle at 84% 80%, rgba(120, 200, 170, 0.12) 0%, rgba(120, 200, 170, 0) 38%),
-                linear-gradient(158deg, #0b2b23 0%, #071812 55%, #04100b 100%);
-            color: #f4efe4;
-            text-align: center;
-        }
-
-        .holiday-slide::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background-image:
-                radial-gradient(rgba(255,255,255,0.55) 1px, transparent 1.6px),
-                radial-gradient(rgba(255,255,255,0.28) 1px, transparent 1.6px);
-            background-size: 190px 190px, 320px 320px;
-            background-position: 0 0, 90px 120px;
-            opacity: 0.18;
-            z-index: 1;
-        }
-
-        .holiday-content {
-            position: relative;
-            z-index: 2;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            width: 100%;
-            max-width: 1180px;
-        }
-
-        .holiday-flake {
-            width: 44px;
-            height: 44px;
-            color: rgba(244, 239, 228, 0.55);
-            margin-bottom: 10px;
-        }
-
-        .holiday-badge {
-            font-size: 0.72rem;
-            font-weight: 800;
-            text-transform: uppercase;
-            letter-spacing: 3px;
-            color: #e8c98a;
-            border: 1px solid rgba(232, 201, 138, 0.45);
-            border-radius: 30px;
-            padding: 5px 16px;
-            margin-bottom: 12px;
-        }
-
-        .holiday-title {
-            color: #f8f3e7;
-            font-size: 2.2rem;
-            font-weight: 800;
-            letter-spacing: 5px;
-            text-transform: uppercase;
-            margin-bottom: 4px;
-        }
-
-        .holiday-subtitle {
-            font-size: 0.9rem;
-            letter-spacing: 2.5px;
-            text-transform: uppercase;
-            color: rgba(244, 239, 228, 0.55);
-            margin-bottom: 20px;
-        }
-
-        .holiday-list {
-            list-style: none;
-            width: 100%;
-            max-width: 900px;
-            margin-bottom: 18px;
-        }
-
-        .holiday-list li {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            gap: 18px;
-            padding: 10px 4px;
-            border-bottom: 1px solid rgba(244, 239, 228, 0.14);
-        }
-
-        .holiday-list li:last-child {
-            border-bottom: none;
-        }
-
-        .h-date {
-            font-size: 1.18rem;
-            font-weight: 700;
-            color: #f8f3e7;
-            white-space: nowrap;
-        }
-
-        .h-note {
-            font-size: 1.02rem;
-            color: #e8c98a;
-            font-weight: 600;
-            letter-spacing: 0.4px;
-            text-align: right;
-        }
-
-        .holiday-note {
-            font-size: 0.82rem;
-            letter-spacing: 1.6px;
-            text-transform: uppercase;
-            color: rgba(244, 239, 228, 0.5);
-            margin-top: 4px;
-        }
-
-        .holiday-note.holiday-note-sub {
-            font-size: 0.68rem;
-            margin-top: 8px;
-            color: rgba(244, 239, 228, 0.35);
-        }
-
         /* Weekly draft night slide */
         .draft-slide {
             background:
@@ -737,66 +609,6 @@
             white-space: nowrap;
         }
 
-        /* Holiday slide: two emphasized rows (early close / late open) */
-        .holiday-list li.h-key {
-            padding: 20px 8px;
-            align-items: center;
-        }
-
-        .holiday-list li.h-key .h-date {
-            font-size: 2rem;
-            display: flex;
-            flex-direction: column;
-            text-align: left;
-        }
-
-        .holiday-list li.h-key .h-date small {
-            font-size: 0.8rem;
-            font-weight: 600;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            color: rgba(244, 239, 228, 0.55);
-            margin-top: 2px;
-        }
-
-        .holiday-list li.h-key .h-note {
-            display: flex;
-            flex-direction: column;
-            align-items: flex-end;
-        }
-
-        .holiday-list li.h-key .h-note em {
-            font-style: normal;
-            font-size: 0.85rem;
-            font-weight: 800;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            color: #e8c98a;
-        }
-
-        .holiday-list li.h-key .h-note strong {
-            font-size: 2.3rem;
-            font-weight: 800;
-            color: #fff8e6;
-            letter-spacing: 0.5px;
-        }
-
-        @media (min-width: 1920px) {
-            .holiday-list li.h-key { padding: 28px 10px; }
-            .holiday-list li.h-key .h-date { font-size: 2.6rem; }
-            .holiday-list li.h-key .h-date small { font-size: 1rem; }
-            .holiday-list li.h-key .h-note em { font-size: 1.05rem; }
-            .holiday-list li.h-key .h-note strong { font-size: 3.1rem; }
-        }
-
-        @media (max-height: 800px) {
-            .holiday-list li.h-key { padding: 12px 8px; }
-            .holiday-list li.h-key .h-date { font-size: 1.35rem; }
-            .holiday-list li.h-key .h-date small { font-size: 0.6rem; }
-            .holiday-list li.h-key .h-note em { font-size: 0.66rem; }
-            .holiday-list li.h-key .h-note strong { font-size: 1.6rem; }
-        }
-
         @media (min-width: 1920px) {
             .promo-title { font-size: 2.6rem; }
             .promo-subtitle { font-size: 1.3rem; }
@@ -804,9 +616,6 @@
             .promo-game-logo { max-height: 56px; }
             .promo-badge { font-size: 0.8rem; }
             .promo-cta { font-size: 1rem; }
-            .holiday-title { font-size: 2.8rem; }
-            .h-date { font-size: 1.4rem; }
-            .h-note { font-size: 1.15rem; }
         }
 
         @media (min-width: 3840px) {
@@ -868,35 +677,7 @@
         </div>
     </div>
 
-    <!-- Slide 2: Holiday Hours -->
-    <div class="slide holiday-slide">
-        <div class="holiday-content">
-            <svg class="holiday-flake" viewBox="0 0 100 100" aria-hidden="true">
-                <g stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none">
-                    <path d="M50 8v84M14 29l72 42M86 29L14 71"/>
-                    <path d="M50 18l-7 7M50 18l7 7M50 82l-7-7M50 82l7-7"/>
-                    <path d="M18 36l9-2M18 36l2 9M82 64l-9 2M82 64l-2-9"/>
-                    <path d="M82 36l-9-2M82 36l-2 9M18 64l9 2M18 64l2-9"/>
-                </g>
-            </svg>
-            <div class="holiday-badge">New Year&rsquo;s Hours</div>
-            <h1 class="holiday-title">Holiday Hours</h1>
-            <div class="holiday-subtitle">Zamliy TCG &middot; New Year&rsquo;s Weekend</div>
-            <ul class="holiday-list">
-                <li class="h-key">
-                    <span class="h-date">Thu, Dec 31<small>New Year&rsquo;s Eve</small></span>
-                    <span class="h-note"><em>Closing early</em><strong>Close at 5:00 PM</strong></span>
-                </li>
-                <li class="h-key">
-                    <span class="h-date">Fri, Jan 1<small>New Year&rsquo;s Day</small></span>
-                    <span class="h-note"><em>Opening late</em><strong>Open at 2:00 PM</strong></span>
-                </li>
-            </ul>
-            <div class="holiday-note holiday-note-sub">Happy holidays from all of us at Zamliy TCG</div>
-        </div>
-    </div>
-
-    <!-- Slide 3: MTG Draft Night -->
+    <!-- Slide 2: MTG Draft Night -->
     <div class="slide promo-slide draft-slide">
         <div class="promo-content">
             <img src="logos/magic-logo.svg" alt="Magic: The Gathering" class="promo-game-logo">
@@ -918,7 +699,7 @@
     </div>
 
 
-    <!-- Slide 4: Reality Fracture Draft Night (Jan 2) -->
+    <!-- Slide 3: Reality Fracture Draft Night (Jan 2) -->
     <div class="slide promo-slide promo-left" style="background-image: url('images/marketing/mtg-reality-fracture-keyart.jpg');">
         <div class="promo-content">
             <img src="logos/magic-logo.svg" alt="Magic: The Gathering" class="promo-game-logo">
@@ -940,7 +721,7 @@
         </div>
     </div>
 
-    <!-- Slide 5: Weekly Events (repeat) -->
+    <!-- Slide 4: Weekly Events (repeat) -->
     <div class="slide">
         <h1>Weekly Event Schedule</h1>
         <ul class="event-list">
